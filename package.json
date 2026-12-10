@@ -1,0 +1,9 @@
+{
+  "name": "techbase-production-workspace",
+  "private": true,
+  "scripts": {
+    "dev": "npm --prefix work run dev",
+    "build": "npm --prefix work run build",
+    "preview": "npm --prefix work run preview"
+  }
+}
